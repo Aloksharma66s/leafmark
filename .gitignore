@@ -1,0 +1,12 @@
+.env
+*.env
+node_modules/
+.next/
+__pycache__/
+.venv/
+*.tsbuildinfo
+*.db
+secret
+legacy/
+.env.production
+.env.local
